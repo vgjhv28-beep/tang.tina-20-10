@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tặng Tina 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to bottom right, #ffd6e8, #ffeaf2);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: "Poppins", sans-serif;
+      overflow: hidden;
+      position: relative;
+    }
+
+    h1 {
+      color: #ff6699;
+      font-size: 2.5em;
+      margin-bottom: 0.3em;
+      text-shadow: 0 0 10px rgba(255, 102, 153, 0.5);
+    }
+
+    .message {
+      text-align: center;
+      max-width: 700px;
+      color: #444;
+      font-size: 1.2em;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(255, 192, 203, 0.4);
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    img {
+      width: 280px;
+      height: 370px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255, 102, 153, 0.6);
+      margin-bottom: 20px;
+    }
+
+    .heart {
+      position: absolute;
+      color: #ff6fa5;
+      font-size: 20px;
+      animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-100vh) scale(0.5); opacity: 0; }
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      color: #ff4081;
+      font-weight: bold;
+    }
+
+    button {
+      background: #ff8fb1;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1.1em;
+      box-shadow: 0 0 10px rgba(255, 102, 153, 0.5);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background: #ff6fa5;
+    }
+  </style>
+</head>
+<body>
+  <h1>💖 For Tina 💖</h1>
+  <img src="z7133979532971_18b5c6d42b292dbe18411ff0541e8add.jpg" alt="Tina Image" />
+  <div class="message">
+    <p><strong>🌸 Vietnamese:</strong><br>
+    Chúc Tina 20/10 thật hạnh phúc, luôn xinh đẹp, đáng yêu và tràn ngập yêu thương.  
+    Cảm ơn bạn vì đã đến và làm cho cuộc sống của tôi thêm rực rỡ, sắc màu hơn.</p>
+    <hr style="border:none;height:1px;background:#ffc1d6;width:80%;margin:15px auto;">
+    <p><strong>💐 English:</strong><br>
+    Wishing you a joyful and beautiful Vietnamese Women's Day, Tina.  
+    You are always lovely, radiant, and full of love.  
+    Thank you for coming into my life and making it brighter and more colorful.</p>
+  </div>
+
+  <button onclick="window.open('https://www.youtube.com/watch?v=s2tEr2d0pmU', '_blank')">
+    💞 Open Song 💞
+  </button>
+
+  <footer>From Dung 💕 For Tina</footer>
+
+  <script>
+    // Hiệu ứng trái tim bay
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = 3 + Math.random() * 5 + "s";
+      heart.innerHTML = "💗";
+      document.body.appendChild(heart);
+      setTimeout(() => { heart.remove(); }, 8000);
+    }
+    setInterval(createHeart, 400);
+  </script>
+</body>
+</html>
